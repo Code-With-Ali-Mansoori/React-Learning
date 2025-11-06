@@ -1,0 +1,23 @@
+.second {
+    font-size: large;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 100px;
+    align-items: center;
+    padding-inline: 20px;
+}
+
+#main {
+    background-color: rgb(136, 132, 75);
+    color: azure;
+    padding-inline: 20px;
+
+}
+
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+

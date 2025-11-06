@@ -1,0 +1,21 @@
+#Nav ,Link{
+    display: flex;
+    gap: 20px;
+    padding-left: 10px;
+    padding-block: 8px;
+    background-color: black;
+}
+
+.links{
+    text-decoration: none;
+    color: white;
+}
+
+.links .logout-btn {
+    background-color : 'grey';
+    color : "white" ;
+    text-align : 'center';
+    font-family : 'sans-serif';
+    padding : 8;
+    border-radius: 6 
+}
